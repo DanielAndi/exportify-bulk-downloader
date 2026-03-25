@@ -1,0 +1,4 @@
+- Multiple csv will be used so we need to test for replicates
+- When downloading music download the entire albums of the songs
+- fall back to spotDL for whatever fails
+- for apps used we are using navidrome for the local storage, amperfy for IOS devices, ultrasonic for android devices

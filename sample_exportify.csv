@@ -1,0 +1,2 @@
+Track URI,Track Name,Artist URI(s),Artist Name(s),Album URI,Album Name,Disc Number,Track Number,Track Duration (ms),Explicit?,Popularity,ISRC
+spotify:track:dummy,Bohemian Rhapsody,spotify:artist:dummy,Queen,spotify:album:dummy,A Night At The Opera,1,1,355000,false,0,GBUM71505904
